@@ -5,7 +5,7 @@
       <app-busca-produto (enviaIDProduto)="recebeIDBusca($event)" (enviaQuantidade)="recebeQuantidade($event)" [atualizaContadorQuantidade]="contadorQuantidade"></app-busca-produto>        
       </div>
       <p class="atalhos">Atalhos</p>
-      <div #ladoEsquerdoBaixo class="m-1 rounded" style="height: 40vh;">
+      <div #ladoEsquerdoBaixo class="m-1 rounded" style="height: fit-content; overflow:scroll">
         <app-painel-venda-rapida  (enviaIDProduto)="recebeIDAtalho($event)" class="d-flex flex-row flex-wrap"></app-painel-venda-rapida>
       </div>
     </div>
